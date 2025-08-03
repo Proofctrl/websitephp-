@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+    overflow-y: scroll; /* wymusza scroll, ale bez paska */
+  }
+  body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+}

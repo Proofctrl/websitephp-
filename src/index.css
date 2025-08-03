@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* CELESTIAL Gaming Theme - Dark */
+    --background: 218 27% 8%;
+    --foreground: 220 100% 95%;
+
+    --card: 220 30% 10%;
+    --card-foreground: 220 100% 95%;
+
+    --popover: 220 30% 10%;
+    --popover-foreground: 220 100% 95%;
+
+    --primary: 235 100% 65%;
+    --primary-foreground: 220 100% 95%;
+
+    --secondary: 220 25% 15%;
+    --secondary-foreground: 220 100% 90%;
+
+    --muted: 220 25% 12%;
+    --muted-foreground: 220 15% 65%;
+
+    --accent: 235 100% 65%;
+    --accent-foreground: 220 100% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 100% 95%;
+
+    --border: 220 25% 20%;
+    --input: 220 25% 15%;
+    --ring: 235 100% 65%;
+
+    --radius: 0.75rem;
+
+    /* Gaming UI Colors */
+    --gaming-blue: 235 100% 65%;
+    --gaming-blue-light: 235 100% 75%;
+    --gaming-dark: 218 27% 8%;
+    --gaming-card: 220 30% 10%;
+    --gaming-border: 220 25% 20%;
+    --gaming-text: 220 100% 95%;
+    --gaming-text-muted: 220 15% 65%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(235 100% 65%), hsl(235 100% 75%));
+    --gradient-dark: linear-gradient(135deg, hsl(218 27% 8%), hsl(220 30% 10%));
+    --gradient-card: linear-gradient(135deg, hsl(220 30% 10%), hsl(220 25% 12%));
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Shadows */
+    --shadow-gaming: 0 10px 30px -10px hsl(235 100% 65% / 0.3);
+    --shadow-card: 0 4px 20px -4px hsl(220 25% 5% / 0.5);
+  }
+
+  .dark {
+    --background: 218 27% 8%;
+    --foreground: 220 100% 95%;
+    --card: 220 30% 10%;
+    --card-foreground: 220 100% 95%;
+    --popover: 220 30% 10%;
+    --popover-foreground: 220 100% 95%;
+    --primary: 235 100% 65%;
+    --primary-foreground: 220 100% 95%;
+    --secondary: 220 25% 15%;
+    --secondary-foreground: 220 100% 90%;
+    --muted: 220 25% 12%;
+    --muted-foreground: 220 15% 65%;
+    --accent: 235 100% 65%;
+    --accent-foreground: 220 100% 95%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 100% 95%;
+    --border: 220 25% 20%;
+    --input: 220 25% 15%;
+    --ring: 235 100% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
